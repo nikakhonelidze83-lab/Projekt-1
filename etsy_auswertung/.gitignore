@@ -1,0 +1,9 @@
+# Zugangsdaten und Tokens niemals hochladen
+.env
+.etsy_token.json
+
+# Erzeugte Berichte enthalten Umsatzzahlen: bleiben lokal
+/berichte/
+/suchbegriffe.csv
+
+__pycache__/
