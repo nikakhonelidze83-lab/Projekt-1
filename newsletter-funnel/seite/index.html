@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gratis-Vorlage</title>
+  <meta name="description" content="Hol dir die kostenlose Vorlage per E-Mail.">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <div class="huelle">
+    <div class="kopf" data-feld="markenname"></div>
+
+    <main class="held">
+      <section>
+        <h1 data-feld="freebieTitel"></h1>
+        <p class="untertitel" data-feld="freebieUntertitel"></p>
+        <ul class="punkte" id="punkte"></ul>
+        <img class="vorschau" id="vorschau" alt="Vorschau der Gratis-Vorlage">
+      </section>
+
+      <section>
+        <div class="formular-karte" id="formular"></div>
+        <p class="kleingedruckt">
+          Nach dem Absenden bekommst du eine E-Mail mit einem Bestätigungslink
+          (Double-Opt-in). Erst nach deinem Klick wirst du eingetragen und bekommst
+          die Vorlage. Abmeldung jederzeit über den Link in jeder E-Mail. Mehr dazu in der
+          <a id="ds-link-text" href="#">Datenschutzerklärung</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="fuss">
+      <a id="impressum-link" href="#">Impressum</a>
+      <a id="datenschutz-link" href="#">Datenschutz</a>
+    </footer>
+  </div>
+
+  <script src="seite.js"></script>
+  <script>
+    (function () {
+      var c = window.FUNNEL_CONFIG;
+      document.title = c.freebieTitel + " | " + c.markenname;
+
+      var punkte = document.getElementById("punkte");
+      c.freebiePunkte.forEach(function (p) {
+        var li = document.createElement("li");
+        li.textContent = p;
+        punkte.appendChild(li);
+      });
+
+      var bild = document.getElementById("vorschau");
+      if (c.vorschaubild) { bild.src = c.vorschaubild; } else { bild.remove(); }
+      bild.onerror = function () { bild.remove(); };
+
+      document.getElementById("ds-link-text").href = c.datenschutzLink;
+
+      var box = document.getElementById("formular");
+      if (c.brevoFormularLink) {
+        var iframe = document.createElement("iframe");
+        iframe.src = c.brevoFormularLink;
+        iframe.title = "Anmeldung zur Gratis-Vorlage";
+        iframe.loading = "lazy";
+        box.appendChild(iframe);
+      } else {
+        box.innerHTML =
+          '<div class="hinweis-fehlt"><strong>Formular fehlt noch.</strong><br>' +
+          'Trage in <code>config.js</code> bei <code>brevoFormularLink</code> den Link ' +
+          'zu deinem Brevo-Formular ein (siehe Anleitung, Schritt 3).</div>';
+      }
+    })();
+  </script>
+</body>
+</html>
