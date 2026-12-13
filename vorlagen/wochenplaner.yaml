@@ -1,0 +1,34 @@
+# Aus dieser Vorlage entsteht pro Farbvariante ein eigenes Produkt.
+slug_prefix: wochenplaner
+language: de
+pdf_title: Meine Woche
+cover_headline: Wochenplaner zum Ausdrucken
+title: "Wochenplaner zum Ausdrucken {variant} | Minimalistischer Planer A4 & US Letter | PDF Download"
+price: 3.90
+# taxonomy_id: 0   # hier oder in config.yaml eintragen
+description: |
+  Minimalistischer Wochenplaner in {variant} zum Sofort-Download.
+
+  Was du bekommst:
+  - 1 PDF mit A4- und US-Letter-Seite
+  - Felder für jeden Wochentag plus Notizen
+  - Beliebig oft ausdruckbar
+
+  Hinweis: Dies ist ein digitales Produkt. Es wird nichts verschickt.
+tags:
+  - wochenplaner
+  - planer pdf
+  - printable planner
+  - weekly planner
+  - planer {variant}
+  - minimalistisch
+  - zum ausdrucken
+  - a4 planer
+  - digital download
+variants:
+  - name: Salbeigrün
+    color: "#7D9A7E"
+  - name: Altrosa
+    color: "#C48B8B"
+  - name: Sandbeige
+    color: "#B59B7A"
