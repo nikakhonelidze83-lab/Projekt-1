@@ -1,0 +1,79 @@
+name: Pinterest – Konto verbinden
+
+# Tauscht den Code aus dem Pinterest-Login gegen einen Zugang und speichert ihn
+# als Secret PINTEREST_REFRESH_TOKEN. Danach zeigt er deine Pinnwände mit ID.
+# Ersetzt "python -m autopilot login-code", du brauchst kein Python auf dem Rechner.
+# Vorher als Secrets anlegen: PINTEREST_APP_ID, PINTEREST_APP_SECRET, GH_SECRETS_TOKEN.
+# Anleitung: EINRICHTUNG.md
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Wert hinter code= aus der Adresszeile (bis zum &)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  verbinden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: pinterest-autopilot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Code einlösen und Pinnwände anzeigen
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REDIRECT_URI: http://localhost:8085/
+          PINTEREST_API_BASE: ${{ vars.PINTEREST_API_BASE || 'https://api.pinterest.com/v5' }}
+          LOGIN_CODE: ${{ inputs.code }}
+          ZIEL: ${{ runner.temp }}/refresh_token
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          from pathlib import Path
+          from autopilot import pinterest_api as api
+          for name in ("PINTEREST_APP_ID", "PINTEREST_APP_SECRET"):
+              if not os.environ.get(name):
+                  print(f"::error::Secret {name} fehlt. Siehe EINRICHTUNG.md, Teil Pinterest.")
+                  sys.exit(1)
+          try:
+              t = api.code_einloesen(os.environ["LOGIN_CODE"].strip(), os.environ["PINTEREST_APP_ID"],
+                                     os.environ["PINTEREST_APP_SECRET"], os.environ["PINTEREST_REDIRECT_URI"])
+          except api.ApiFehler as f:
+              print(f"::error::Pinterest hat den Code abgelehnt ({f}). Der Code gilt nur kurz und nur einmal: Login-Link neu öffnen.")
+              sys.exit(1)
+          print(f"::add-mask::{t.access_token}")
+          if not t.refresh_token:
+              print("::error::Pinterest hat keinen Refresh-Token geschickt.")
+              sys.exit(1)
+          print(f"::add-mask::{t.refresh_token}")
+          Path(os.environ["ZIEL"]).write_text(t.refresh_token, encoding="utf-8")
+          print("Verbunden. Deine Pinnwände (ID  Name):")
+          try:
+              for b in api.PinterestClient(t.access_token).boards():
+                  print(f"  {b.get('id')}  {b.get('name')}")
+          except api.ApiFehler as f:
+              print(f"Pinnwände konnten nicht gelesen werden: {f}")
+          PY
+      - name: Zugang als Secret speichern
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          DATEI: ${{ runner.temp }}/refresh_token
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Secret GH_SECRETS_TOKEN fehlt, der Zugang kann nicht gespeichert werden. Siehe EINRICHTUNG.md."
+            exit 1
+          fi
+          gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$DATEI"
+          rm -f "$DATEI"
+          echo "Gespeichert als Secret PINTEREST_REFRESH_TOKEN."
