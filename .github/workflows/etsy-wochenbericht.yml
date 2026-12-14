@@ -1,0 +1,100 @@
+name: Etsy – Wochenbericht
+
+# Jeden Montag um 6:00 UTC (7:00 Uhr in Berlin, im Sommer 8:00 Uhr).
+# Holt die Etsy-Zahlen NUR LESEND, legt den Bericht als GitHub-Issue an
+# (GitHub schickt dir dazu eine Mail) und speichert ihn im Zweig "berichte".
+# Läuft nur, wenn das Repository PRIVAT ist, weil der Bericht Umsatzzahlen enthält.
+# Vorher als Secrets anlegen: ETSY_KEYSTRING, ETSY_SHARED_SECRET, ETSY_REFRESH_TOKEN
+# (optional ETSY_SHOP_ID, GH_SECRETS_TOKEN). Anleitung: EINRICHTUNG.md
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: etsy-wochenbericht
+  cancel-in-progress: false
+
+jobs:
+  bericht:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Nur in privatem Repository
+        if: ${{ !github.event.repository.private }}
+        run: |
+          echo "::error::Das Repository ist öffentlich. Der Bericht enthält Umsatzzahlen und wird deshalb nicht erstellt. Stelle das Repository auf privat (Settings → General → Danger Zone → Change visibility)."
+          exit 1
+
+      - uses: actions/checkout@v4
+
+      - name: Verlauf der letzten Wochen holen
+        run: |
+          if git fetch --depth=1 origin berichte 2>/dev/null; then
+            git worktree add ../berichte-zweig FETCH_HEAD
+          else
+            mkdir -p ../berichte-zweig
+          fi
+          mkdir -p ../berichte-zweig/berichte
+          rm -rf etsy_auswertung/berichte
+          cp -r ../berichte-zweig/berichte etsy_auswertung/berichte
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bericht erstellen (nur lesend)
+        working-directory: etsy_auswertung
+        env:
+          ETSY_KEYSTRING: ${{ secrets.ETSY_KEYSTRING }}
+          ETSY_SHARED_SECRET: ${{ secrets.ETSY_SHARED_SECRET }}
+          ETSY_REFRESH_TOKEN: ${{ secrets.ETSY_REFRESH_TOKEN }}
+          ETSY_SHOP_ID: ${{ secrets.ETSY_SHOP_ID }}
+        run: |
+          heute=$(TZ=Europe/Berlin date +%F)
+          python3 wochenbericht.py --datum "$heute"
+          echo "HEUTE=$heute" >> "$GITHUB_ENV"
+
+      - name: Neuen Etsy-Zugang speichern
+        if: ${{ always() && github.event.repository.private }}
+        working-directory: etsy_auswertung
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          [ -f .etsy_token.json ] || exit 0
+          python3 -c 'import json;print(json.load(open(".etsy_token.json"))["refresh_token"])' > "$RUNNER_TEMP/etsy_rt"
+          echo "::add-mask::$(cat "$RUNNER_TEMP/etsy_rt")"
+          if [ -n "$GH_TOKEN" ]; then
+            gh secret set ETSY_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/etsy_rt"
+            echo "Etsy-Zugang erneuert."
+          else
+            echo "::warning::Ohne GH_SECRETS_TOKEN kann der erneuerte Etsy-Zugang nicht gespeichert werden. Spätestens nach 90 Tagen neu anmelden."
+          fi
+          rm -f "$RUNNER_TEMP/etsy_rt" .etsy_token.json
+
+      - name: Bericht als Issue anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          datei="etsy_auswertung/berichte/etsy-bericht-$HEUTE.md"
+          { echo "@${{ github.repository_owner }} dein Wochenbericht ist da."; echo; cat "$datei"; } > "$RUNNER_TEMP/issue.md"
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Etsy-Wochenbericht $HEUTE" \
+            --body-file "$RUNNER_TEMP/issue.md"
+
+      - name: Bericht und Verlauf im Zweig "berichte" speichern
+        run: |
+          cd ../berichte-zweig
+          rm -rf berichte && cp -r "$GITHUB_WORKSPACE/etsy_auswertung/berichte" berichte
+          [ -e .git ] || git init -q
+          git config user.name "etsy-wochenbericht"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add berichte
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Etsy-Wochenbericht $HEUTE"
+          git push "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" HEAD:refs/heads/berichte

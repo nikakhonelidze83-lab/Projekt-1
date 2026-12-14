@@ -1,0 +1,45 @@
+name: Brevo – Willkommens-Mails hochladen
+
+# Lädt die 5 Mails aus newsletter-funnel/mails als VORLAGEN zu Brevo hoch.
+# Es wird dabei keine einzige Mail verschickt.
+# Vorher in GitHub anlegen (Settings → Secrets and variables → Actions):
+#   Secret  BREVO_API_KEY   (Brevo → Einstellungen → SMTP & API → API-Schlüssel)
+#   Secret  ABSENDER_EMAIL  (in Brevo bestätigte Absender-Adresse)
+# Anleitung: EINRICHTUNG.md
+
+on:
+  workflow_dispatch:
+    inputs:
+      nur_pruefen:
+        description: "Nur prüfen (Mails bauen, nichts hochladen)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  hochladen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: newsletter-funnel
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mails bauen
+        run: python3 skripte/mails_zu_brevo.py --vorschau
+      - name: Zu Brevo hochladen
+        if: ${{ !inputs.nur_pruefen }}
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          ABSENDER_EMAIL: ${{ secrets.ABSENDER_EMAIL }}
+        run: |
+          if [ -z "$BREVO_API_KEY" ] || [ -z "$ABSENDER_EMAIL" ]; then
+            echo "::error::Secret BREVO_API_KEY oder ABSENDER_EMAIL fehlt. Siehe EINRICHTUNG.md, Teil Brevo."
+            exit 1
+          fi
+          python3 skripte/mails_zu_brevo.py --hochladen
