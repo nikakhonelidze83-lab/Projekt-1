@@ -48,6 +48,22 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Pakete installieren
+        run: |
+          if [ -f pyproject.toml ]; then pip install -q -e .; fi
+
+      - name: Etsy-Zugang bereitstellen
+        env:
+          ETSY_REFRESH_TOKEN: ${{ secrets.ETSY_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$ETSY_REFRESH_TOKEN" ]; then
+            echo "::error::Secret ETSY_REFRESH_TOKEN fehlt. Siehe EINRICHTUNG.md, Teil Wochenbericht."
+            exit 1
+          fi
+          # Gemeinsamer Login (etsy-auto): state/tokens.json, sofort erneuern lassen.
+          mkdir -p state
+          python3 -c 'import json,os;json.dump({"refresh_token":os.environ["ETSY_REFRESH_TOKEN"],"access_token":"","expires_at":0},open("state/tokens.json","w"))'
+
       - name: Bericht erstellen (nur lesend)
         working-directory: etsy_auswertung
         env:
@@ -60,14 +76,25 @@ jobs:
           python3 wochenbericht.py --datum "$heute"
           echo "HEUTE=$heute" >> "$GITHUB_ENV"
 
-      - name: Neuen Etsy-Zugang speichern
+      - name: Erneuerten Etsy-Zugang speichern
         if: ${{ always() && github.event.repository.private }}
-        working-directory: etsy_auswertung
         env:
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          ALT: ${{ secrets.ETSY_REFRESH_TOKEN }}
         run: |
-          [ -f .etsy_token.json ] || exit 0
-          python3 -c 'import json;print(json.load(open(".etsy_token.json"))["refresh_token"])' > "$RUNNER_TEMP/etsy_rt"
+          python3 - > "$RUNNER_TEMP/etsy_rt" <<'PY'
+          import json, os
+          for datei in ("state/tokens.json", "etsy_auswertung/.etsy_token.json"):
+              try:
+                  rt = json.load(open(datei)).get("refresh_token") or ""
+              except (OSError, ValueError):
+                  continue
+              if rt and rt != os.environ.get("ALT"):
+                  print(rt, end="")
+                  break
+          PY
+          rm -f state/tokens.json etsy_auswertung/.etsy_token.json
+          [ -s "$RUNNER_TEMP/etsy_rt" ] || { echo "Etsy-Zugang unverändert."; exit 0; }
           echo "::add-mask::$(cat "$RUNNER_TEMP/etsy_rt")"
           if [ -n "$GH_TOKEN" ]; then
             gh secret set ETSY_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/etsy_rt"
@@ -75,7 +102,7 @@ jobs:
           else
             echo "::warning::Ohne GH_SECRETS_TOKEN kann der erneuerte Etsy-Zugang nicht gespeichert werden. Spätestens nach 90 Tagen neu anmelden."
           fi
-          rm -f "$RUNNER_TEMP/etsy_rt" .etsy_token.json
+          rm -f "$RUNNER_TEMP/etsy_rt"
 
       - name: Bericht als Issue anlegen
         env:

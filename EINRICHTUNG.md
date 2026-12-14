@@ -64,7 +64,7 @@ Läuft jeden **Montag um 7 Uhr** (im Sommer 8 Uhr, deutsche Zeit). Er liest nur,
 
 1. Repository muss privat sein (Schritt 0).
 2. Secrets anlegen: `ETSY_KEYSTRING`, `ETSY_SHARED_SECRET`, `ETSY_REFRESH_TOKEN`
-   (kommen aus der Etsy-App-Einrichtung; Rechte mindestens `transactions_r listings_r shops_r`).
+   (Keystring und Shared Secret aus deiner Etsy-App; den Refresh-Token zeigt dir die Etsy-Einrichtung, Rechte mindestens `transactions_r listings_r shops_r`).
 3. Zum Testen: Actions → **Etsy – Wochenbericht** → Run workflow.
 
 Der Bericht kommt als **Issue** (Reiter *Issues*), GitHub schickt dir dazu eine Mail.
