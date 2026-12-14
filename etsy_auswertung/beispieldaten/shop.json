@@ -1,0 +1,3011 @@
+{
+ "hinweis": "Erfundene Beispieldaten im Format der Etsy-API, nur zum Ausprobieren.",
+ "stichtag": "2026-12-14",
+ "shop_id": 12345678,
+ "inserate": [
+  {
+   "listing_id": 1000,
+   "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+   "tags": [
+    "budget planer",
+    "haushaltsbuch",
+    "finanzplaner",
+    "sparplan",
+    "budget vorlage",
+    "geld sparen",
+    "planer 2027",
+    "pdf planer",
+    "ausdrucken",
+    "finanzen",
+    "monatsbudget",
+    "ausgaben tracker",
+    "sparchallenge"
+   ],
+   "views": 2400,
+   "num_favorers": 85,
+   "price": {
+    "amount": 490,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1000",
+   "original_creation_timestamp": 1786838400
+  },
+  {
+   "listing_id": 1001,
+   "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+   "tags": [
+    "sparchallenge",
+    "cash stuffing",
+    "umschlag methode",
+    "geld sparen",
+    "sparplan",
+    "budget planer",
+    "sparen vorlage",
+    "challenge",
+    "ausdrucken"
+   ],
+   "views": 1500,
+   "num_favorers": 60,
+   "price": {
+    "amount": 290,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1001",
+   "original_creation_timestamp": 1785110400
+  },
+  {
+   "listing_id": 1002,
+   "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+   "tags": [
+    "wochenplaner",
+    "digital planner",
+    "goodnotes",
+    "minimalistisch",
+    "planer",
+    "notability",
+    "ipad planer",
+    "to do liste"
+   ],
+   "views": 900,
+   "num_favorers": 30,
+   "price": {
+    "amount": 650,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1002",
+   "original_creation_timestamp": 1783382400
+  },
+  {
+   "listing_id": 1003,
+   "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+   "tags": [
+    "hochzeitsplaner",
+    "hochzeit checkliste",
+    "wedding planner",
+    "hochzeit",
+    "braut geschenk",
+    "hochzeitsplanung",
+    "planer 2027"
+   ],
+   "views": 700,
+   "num_favorers": 40,
+   "price": {
+    "amount": 1290,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1003",
+   "original_creation_timestamp": 1781654400
+  },
+  {
+   "listing_id": 1004,
+   "title": "Meal Prep Planer | Essensplaner mit Einkaufsliste",
+   "tags": [
+    "essensplaner",
+    "meal prep",
+    "einkaufsliste",
+    "wochenplan essen",
+    "rezepte",
+    "ausdrucken",
+    "familienplaner",
+    "planer"
+   ],
+   "views": 450,
+   "num_favorers": 12,
+   "price": {
+    "amount": 390,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1004",
+   "original_creation_timestamp": 1779926400
+  },
+  {
+   "listing_id": 1005,
+   "title": "Kinder Belohnungstafel | Routine Karten zum Ausdrucken",
+   "tags": [
+    "belohnungstafel",
+    "kinder routine",
+    "montessori",
+    "routine karten",
+    "kinderzimmer",
+    "ausdrucken"
+   ],
+   "views": 1300,
+   "num_favorers": 55,
+   "price": {
+    "amount": 450,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1005",
+   "original_creation_timestamp": 1778198400
+  },
+  {
+   "listing_id": 1006,
+   "title": "Social Media Content Kalender 2027 | Instagram Planer",
+   "tags": [
+    "content kalender",
+    "instagram planer",
+    "social media",
+    "marketing",
+    "canva vorlage",
+    "planer 2027"
+   ],
+   "views": 350,
+   "num_favorers": 9,
+   "price": {
+    "amount": 2400,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1006",
+   "original_creation_timestamp": 1776470400
+  },
+  {
+   "listing_id": 1007,
+   "title": "Bewerbungsvorlage Modern | Lebenslauf Word Canva",
+   "tags": [
+    "lebenslauf",
+    "bewerbung",
+    "cv vorlage",
+    "word vorlage",
+    "canva",
+    "bewerbungsvorlage",
+    "deckblatt",
+    "anschreiben"
+   ],
+   "views": 600,
+   "num_favorers": 18,
+   "price": {
+    "amount": 990,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1007",
+   "original_creation_timestamp": 1774742400
+  },
+  {
+   "listing_id": 1008,
+   "title": "Geburtstagskalender immerwährend | Poster A4",
+   "tags": [
+    "geburtstagskalender",
+    "kalender",
+    "poster"
+   ],
+   "views": 40,
+   "num_favorers": 1,
+   "price": {
+    "amount": 350,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1008",
+   "original_creation_timestamp": 1773014400
+  },
+  {
+   "listing_id": 1009,
+   "title": "Gewohnheitstracker Habit Tracker | Monatsübersicht",
+   "tags": [
+    "habit tracker",
+    "gewohnheiten"
+   ],
+   "views": 25,
+   "num_favorers": 0,
+   "price": {
+    "amount": 250,
+    "divisor": 100,
+    "currency_code": "EUR"
+   },
+   "state": "active",
+   "url": "https://www.etsy.com/listing/1009",
+   "original_creation_timestamp": 1771286400
+  }
+ ],
+ "bestellungen": [
+  {
+   "receipt_id": 900001,
+   "status": "Completed",
+   "created_timestamp": 1796812714,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796812714
+    }
+   ]
+  },
+  {
+   "receipt_id": 900002,
+   "status": "Completed",
+   "created_timestamp": 1796950129,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796950129
+    }
+   ]
+  },
+  {
+   "receipt_id": 900003,
+   "status": "Completed",
+   "created_timestamp": 1796899502,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796899502
+    }
+   ]
+  },
+  {
+   "receipt_id": 900004,
+   "status": "Completed",
+   "created_timestamp": 1797097524,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797097524
+    }
+   ]
+  },
+  {
+   "receipt_id": 900005,
+   "status": "Completed",
+   "created_timestamp": 1796949650,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796949650
+    }
+   ]
+  },
+  {
+   "receipt_id": 900006,
+   "status": "Completed",
+   "created_timestamp": 1797071385,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797071385
+    }
+   ]
+  },
+  {
+   "receipt_id": 900007,
+   "status": "Completed",
+   "created_timestamp": 1792964171,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792964171
+    }
+   ]
+  },
+  {
+   "receipt_id": 900008,
+   "status": "Completed",
+   "created_timestamp": 1793401129,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793401129
+    }
+   ]
+  },
+  {
+   "receipt_id": 900009,
+   "status": "Completed",
+   "created_timestamp": 1796687198,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796687198
+    }
+   ]
+  },
+  {
+   "receipt_id": 900010,
+   "status": "Completed",
+   "created_timestamp": 1797135159,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797135159
+    }
+   ]
+  },
+  {
+   "receipt_id": 900011,
+   "status": "Completed",
+   "created_timestamp": 1795520799,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795520799
+    }
+   ]
+  },
+  {
+   "receipt_id": 900012,
+   "status": "Completed",
+   "created_timestamp": 1796365229,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796365229
+    }
+   ]
+  },
+  {
+   "receipt_id": 900013,
+   "status": "Completed",
+   "created_timestamp": 1792862989,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792862989
+    }
+   ]
+  },
+  {
+   "receipt_id": 900014,
+   "status": "Completed",
+   "created_timestamp": 1797170353,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797170353
+    }
+   ]
+  },
+  {
+   "receipt_id": 900015,
+   "status": "Completed",
+   "created_timestamp": 1796209456,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796209456
+    }
+   ]
+  },
+  {
+   "receipt_id": 900016,
+   "status": "Completed",
+   "created_timestamp": 1794629514,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794629514
+    }
+   ]
+  },
+  {
+   "receipt_id": 900017,
+   "status": "Completed",
+   "created_timestamp": 1793328461,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793328461
+    }
+   ]
+  },
+  {
+   "receipt_id": 900018,
+   "status": "Completed",
+   "created_timestamp": 1795582440,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795582440
+    }
+   ]
+  },
+  {
+   "receipt_id": 900019,
+   "status": "Completed",
+   "created_timestamp": 1796858988,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796858988
+    }
+   ]
+  },
+  {
+   "receipt_id": 900020,
+   "status": "Completed",
+   "created_timestamp": 1793839930,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793839930
+    }
+   ]
+  },
+  {
+   "receipt_id": 900021,
+   "status": "Completed",
+   "created_timestamp": 1792046434,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792046434
+    }
+   ]
+  },
+  {
+   "receipt_id": 900022,
+   "status": "Completed",
+   "created_timestamp": 1796953519,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796953519
+    }
+   ]
+  },
+  {
+   "receipt_id": 900023,
+   "status": "Completed",
+   "created_timestamp": 1796910675,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796910675
+    }
+   ]
+  },
+  {
+   "receipt_id": 900024,
+   "status": "Completed",
+   "created_timestamp": 1797091019,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797091019
+    }
+   ]
+  },
+  {
+   "receipt_id": 900025,
+   "status": "Completed",
+   "created_timestamp": 1791721113,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791721113
+    }
+   ]
+  },
+  {
+   "receipt_id": 900026,
+   "status": "Completed",
+   "created_timestamp": 1790664936,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790664936
+    }
+   ]
+  },
+  {
+   "receipt_id": 900027,
+   "status": "Completed",
+   "created_timestamp": 1792358246,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792358246
+    }
+   ]
+  },
+  {
+   "receipt_id": 900028,
+   "status": "Completed",
+   "created_timestamp": 1793377177,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793377177
+    }
+   ]
+  },
+  {
+   "receipt_id": 900029,
+   "status": "Completed",
+   "created_timestamp": 1791007742,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791007742
+    }
+   ]
+  },
+  {
+   "receipt_id": 900030,
+   "status": "Completed",
+   "created_timestamp": 1794259365,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794259365
+    }
+   ]
+  },
+  {
+   "receipt_id": 900031,
+   "status": "Completed",
+   "created_timestamp": 1797002875,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797002875
+    }
+   ]
+  },
+  {
+   "receipt_id": 900032,
+   "status": "Completed",
+   "created_timestamp": 1792790245,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792790245
+    }
+   ]
+  },
+  {
+   "receipt_id": 900033,
+   "status": "Completed",
+   "created_timestamp": 1791180277,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791180277
+    }
+   ]
+  },
+  {
+   "receipt_id": 900034,
+   "status": "Completed",
+   "created_timestamp": 1794952084,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794952084
+    }
+   ]
+  },
+  {
+   "receipt_id": 900035,
+   "status": "Completed",
+   "created_timestamp": 1797150143,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797150143
+    }
+   ]
+  },
+  {
+   "receipt_id": 900036,
+   "status": "Completed",
+   "created_timestamp": 1797170744,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797170744
+    }
+   ]
+  },
+  {
+   "receipt_id": 900037,
+   "status": "Completed",
+   "created_timestamp": 1797056642,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797056642
+    }
+   ]
+  },
+  {
+   "receipt_id": 900038,
+   "status": "Completed",
+   "created_timestamp": 1794912822,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794912822
+    }
+   ]
+  },
+  {
+   "receipt_id": 900039,
+   "status": "Completed",
+   "created_timestamp": 1796912052,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796912052
+    }
+   ]
+  },
+  {
+   "receipt_id": 900040,
+   "status": "Completed",
+   "created_timestamp": 1793636529,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793636529
+    }
+   ]
+  },
+  {
+   "receipt_id": 900041,
+   "status": "Completed",
+   "created_timestamp": 1791205474,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791205474
+    }
+   ]
+  },
+  {
+   "receipt_id": 900042,
+   "status": "Completed",
+   "created_timestamp": 1795731138,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795731138
+    }
+   ]
+  },
+  {
+   "receipt_id": 900043,
+   "status": "Completed",
+   "created_timestamp": 1795155147,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795155147
+    }
+   ]
+  },
+  {
+   "receipt_id": 900044,
+   "status": "Completed",
+   "created_timestamp": 1797099823,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797099823
+    }
+   ]
+  },
+  {
+   "receipt_id": 900045,
+   "status": "Completed",
+   "created_timestamp": 1796913094,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796913094
+    }
+   ]
+  },
+  {
+   "receipt_id": 900046,
+   "status": "Completed",
+   "created_timestamp": 1793297770,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793297770
+    }
+   ]
+  },
+  {
+   "receipt_id": 900047,
+   "status": "Completed",
+   "created_timestamp": 1797200283,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797200283
+    }
+   ]
+  },
+  {
+   "receipt_id": 900048,
+   "status": "Completed",
+   "created_timestamp": 1795076896,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795076896
+    }
+   ]
+  },
+  {
+   "receipt_id": 900049,
+   "status": "Completed",
+   "created_timestamp": 1789901150,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789901150
+    }
+   ]
+  },
+  {
+   "receipt_id": 900050,
+   "status": "Completed",
+   "created_timestamp": 1793920577,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793920577
+    }
+   ]
+  },
+  {
+   "receipt_id": 900051,
+   "status": "Completed",
+   "created_timestamp": 1796662362,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796662362
+    }
+   ]
+  },
+  {
+   "receipt_id": 900052,
+   "status": "Completed",
+   "created_timestamp": 1791577064,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791577064
+    }
+   ]
+  },
+  {
+   "receipt_id": 900053,
+   "status": "Completed",
+   "created_timestamp": 1791408506,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791408506
+    }
+   ]
+  },
+  {
+   "receipt_id": 900054,
+   "status": "Completed",
+   "created_timestamp": 1796822781,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796822781
+    }
+   ]
+  },
+  {
+   "receipt_id": 900055,
+   "status": "Completed",
+   "created_timestamp": 1797080140,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797080140
+    }
+   ]
+  },
+  {
+   "receipt_id": 900056,
+   "status": "Completed",
+   "created_timestamp": 1796474955,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796474955
+    }
+   ]
+  },
+  {
+   "receipt_id": 900057,
+   "status": "Completed",
+   "created_timestamp": 1797114914,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797114914
+    }
+   ]
+  },
+  {
+   "receipt_id": 900058,
+   "status": "Completed",
+   "created_timestamp": 1796809241,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796809241
+    }
+   ]
+  },
+  {
+   "receipt_id": 900059,
+   "status": "Completed",
+   "created_timestamp": 1797140440,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797140440
+    }
+   ]
+  },
+  {
+   "receipt_id": 900060,
+   "status": "Completed",
+   "created_timestamp": 1797053834,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797053834
+    }
+   ]
+  },
+  {
+   "receipt_id": 900061,
+   "status": "Completed",
+   "created_timestamp": 1795239338,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795239338
+    }
+   ]
+  },
+  {
+   "receipt_id": 900062,
+   "status": "Completed",
+   "created_timestamp": 1796697176,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796697176
+    }
+   ]
+  },
+  {
+   "receipt_id": 900063,
+   "status": "Completed",
+   "created_timestamp": 1789500050,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789500050
+    }
+   ]
+  },
+  {
+   "receipt_id": 900064,
+   "status": "Completed",
+   "created_timestamp": 1797144596,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797144596
+    }
+   ]
+  },
+  {
+   "receipt_id": 900065,
+   "status": "Completed",
+   "created_timestamp": 1795274258,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795274258
+    }
+   ]
+  },
+  {
+   "receipt_id": 900066,
+   "status": "Completed",
+   "created_timestamp": 1797192431,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797192431
+    }
+   ]
+  },
+  {
+   "receipt_id": 900067,
+   "status": "Completed",
+   "created_timestamp": 1789922191,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789922191
+    }
+   ]
+  },
+  {
+   "receipt_id": 900068,
+   "status": "Completed",
+   "created_timestamp": 1796565573,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796565573
+    }
+   ]
+  },
+  {
+   "receipt_id": 900069,
+   "status": "Completed",
+   "created_timestamp": 1797135210,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797135210
+    }
+   ]
+  },
+  {
+   "receipt_id": 900070,
+   "status": "Completed",
+   "created_timestamp": 1789647022,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789647022
+    }
+   ]
+  },
+  {
+   "receipt_id": 900071,
+   "status": "Completed",
+   "created_timestamp": 1792350073,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792350073
+    }
+   ]
+  },
+  {
+   "receipt_id": 900072,
+   "status": "Completed",
+   "created_timestamp": 1796739531,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796739531
+    }
+   ]
+  },
+  {
+   "receipt_id": 900073,
+   "status": "Completed",
+   "created_timestamp": 1793778171,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793778171
+    }
+   ]
+  },
+  {
+   "receipt_id": 900074,
+   "status": "Completed",
+   "created_timestamp": 1796715597,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796715597
+    }
+   ]
+  },
+  {
+   "receipt_id": 900075,
+   "status": "Completed",
+   "created_timestamp": 1789582433,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789582433
+    }
+   ]
+  },
+  {
+   "receipt_id": 900076,
+   "status": "Completed",
+   "created_timestamp": 1791330872,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791330872
+    }
+   ]
+  },
+  {
+   "receipt_id": 900077,
+   "status": "Completed",
+   "created_timestamp": 1796893332,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796893332
+    }
+   ]
+  },
+  {
+   "receipt_id": 900078,
+   "status": "Completed",
+   "created_timestamp": 1797189503,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797189503
+    }
+   ]
+  },
+  {
+   "receipt_id": 900079,
+   "status": "Completed",
+   "created_timestamp": 1795724264,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795724264
+    }
+   ]
+  },
+  {
+   "receipt_id": 900080,
+   "status": "Completed",
+   "created_timestamp": 1792383371,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792383371
+    }
+   ]
+  },
+  {
+   "receipt_id": 900081,
+   "status": "Completed",
+   "created_timestamp": 1794474633,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794474633
+    }
+   ]
+  },
+  {
+   "receipt_id": 900082,
+   "status": "Completed",
+   "created_timestamp": 1789551103,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789551103
+    }
+   ]
+  },
+  {
+   "receipt_id": 900083,
+   "status": "Completed",
+   "created_timestamp": 1797069203,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797069203
+    }
+   ]
+  },
+  {
+   "receipt_id": 900084,
+   "status": "Completed",
+   "created_timestamp": 1796828964,
+   "transactions": [
+    {
+     "listing_id": 1000,
+     "title": "Budget Planer 2027 Deutsch | Haushaltsbuch PDF zum Ausdrucken",
+     "quantity": 1,
+     "price": {
+      "amount": 490,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796828964
+    }
+   ]
+  },
+  {
+   "receipt_id": 900085,
+   "status": "Completed",
+   "created_timestamp": 1790422726,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790422726
+    }
+   ]
+  },
+  {
+   "receipt_id": 900086,
+   "status": "Completed",
+   "created_timestamp": 1791003254,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791003254
+    }
+   ]
+  },
+  {
+   "receipt_id": 900087,
+   "status": "Completed",
+   "created_timestamp": 1794215856,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794215856
+    }
+   ]
+  },
+  {
+   "receipt_id": 900088,
+   "status": "Completed",
+   "created_timestamp": 1792738284,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792738284
+    }
+   ]
+  },
+  {
+   "receipt_id": 900089,
+   "status": "Completed",
+   "created_timestamp": 1791391774,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791391774
+    }
+   ]
+  },
+  {
+   "receipt_id": 900090,
+   "status": "Completed",
+   "created_timestamp": 1796891967,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796891967
+    }
+   ]
+  },
+  {
+   "receipt_id": 900091,
+   "status": "Completed",
+   "created_timestamp": 1790329831,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790329831
+    }
+   ]
+  },
+  {
+   "receipt_id": 900092,
+   "status": "Completed",
+   "created_timestamp": 1791555161,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791555161
+    }
+   ]
+  },
+  {
+   "receipt_id": 900093,
+   "status": "Completed",
+   "created_timestamp": 1791855317,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791855317
+    }
+   ]
+  },
+  {
+   "receipt_id": 900094,
+   "status": "Completed",
+   "created_timestamp": 1794227532,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794227532
+    }
+   ]
+  },
+  {
+   "receipt_id": 900095,
+   "status": "Completed",
+   "created_timestamp": 1796378544,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796378544
+    }
+   ]
+  },
+  {
+   "receipt_id": 900096,
+   "status": "Completed",
+   "created_timestamp": 1791490912,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791490912
+    }
+   ]
+  },
+  {
+   "receipt_id": 900097,
+   "status": "Completed",
+   "created_timestamp": 1795348105,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795348105
+    }
+   ]
+  },
+  {
+   "receipt_id": 900098,
+   "status": "Completed",
+   "created_timestamp": 1791380619,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791380619
+    }
+   ]
+  },
+  {
+   "receipt_id": 900099,
+   "status": "Completed",
+   "created_timestamp": 1789715684,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789715684
+    }
+   ]
+  },
+  {
+   "receipt_id": 900100,
+   "status": "Completed",
+   "created_timestamp": 1794875467,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794875467
+    }
+   ]
+  },
+  {
+   "receipt_id": 900101,
+   "status": "Completed",
+   "created_timestamp": 1794832905,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794832905
+    }
+   ]
+  },
+  {
+   "receipt_id": 900102,
+   "status": "Completed",
+   "created_timestamp": 1789963871,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789963871
+    }
+   ]
+  },
+  {
+   "receipt_id": 900103,
+   "status": "Completed",
+   "created_timestamp": 1792089123,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792089123
+    }
+   ]
+  },
+  {
+   "receipt_id": 900104,
+   "status": "Completed",
+   "created_timestamp": 1796429523,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796429523
+    }
+   ]
+  },
+  {
+   "receipt_id": 900105,
+   "status": "Completed",
+   "created_timestamp": 1796069649,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796069649
+    }
+   ]
+  },
+  {
+   "receipt_id": 900106,
+   "status": "Completed",
+   "created_timestamp": 1790378185,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790378185
+    }
+   ]
+  },
+  {
+   "receipt_id": 900107,
+   "status": "Completed",
+   "created_timestamp": 1791326860,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791326860
+    }
+   ]
+  },
+  {
+   "receipt_id": 900108,
+   "status": "Completed",
+   "created_timestamp": 1796568006,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796568006
+    }
+   ]
+  },
+  {
+   "receipt_id": 900109,
+   "status": "Completed",
+   "created_timestamp": 1791136533,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791136533
+    }
+   ]
+  },
+  {
+   "receipt_id": 900110,
+   "status": "Completed",
+   "created_timestamp": 1789628892,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789628892
+    }
+   ]
+  },
+  {
+   "receipt_id": 900111,
+   "status": "Completed",
+   "created_timestamp": 1792700083,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792700083
+    }
+   ]
+  },
+  {
+   "receipt_id": 900112,
+   "status": "Completed",
+   "created_timestamp": 1795217093,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795217093
+    }
+   ]
+  },
+  {
+   "receipt_id": 900113,
+   "status": "Completed",
+   "created_timestamp": 1793643114,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793643114
+    }
+   ]
+  },
+  {
+   "receipt_id": 900114,
+   "status": "Completed",
+   "created_timestamp": 1796048072,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796048072
+    }
+   ]
+  },
+  {
+   "receipt_id": 900115,
+   "status": "Completed",
+   "created_timestamp": 1789723371,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1789723371
+    }
+   ]
+  },
+  {
+   "receipt_id": 900116,
+   "status": "Completed",
+   "created_timestamp": 1792767647,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792767647
+    }
+   ]
+  },
+  {
+   "receipt_id": 900117,
+   "status": "Completed",
+   "created_timestamp": 1793828389,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793828389
+    }
+   ]
+  },
+  {
+   "receipt_id": 900118,
+   "status": "Completed",
+   "created_timestamp": 1790094586,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790094586
+    }
+   ]
+  },
+  {
+   "receipt_id": 900119,
+   "status": "Completed",
+   "created_timestamp": 1794580700,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794580700
+    }
+   ]
+  },
+  {
+   "receipt_id": 900120,
+   "status": "Completed",
+   "created_timestamp": 1790701191,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790701191
+    }
+   ]
+  },
+  {
+   "receipt_id": 900121,
+   "status": "Completed",
+   "created_timestamp": 1791139924,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791139924
+    }
+   ]
+  },
+  {
+   "receipt_id": 900122,
+   "status": "Completed",
+   "created_timestamp": 1796177349,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796177349
+    }
+   ]
+  },
+  {
+   "receipt_id": 900123,
+   "status": "Completed",
+   "created_timestamp": 1795911587,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795911587
+    }
+   ]
+  },
+  {
+   "receipt_id": 900124,
+   "status": "Completed",
+   "created_timestamp": 1795630168,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795630168
+    }
+   ]
+  },
+  {
+   "receipt_id": 900125,
+   "status": "Completed",
+   "created_timestamp": 1795986572,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795986572
+    }
+   ]
+  },
+  {
+   "receipt_id": 900126,
+   "status": "Completed",
+   "created_timestamp": 1793320924,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793320924
+    }
+   ]
+  },
+  {
+   "receipt_id": 900127,
+   "status": "Completed",
+   "created_timestamp": 1795861033,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795861033
+    }
+   ]
+  },
+  {
+   "receipt_id": 900128,
+   "status": "Completed",
+   "created_timestamp": 1794696529,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794696529
+    }
+   ]
+  },
+  {
+   "receipt_id": 900129,
+   "status": "Completed",
+   "created_timestamp": 1796652378,
+   "transactions": [
+    {
+     "listing_id": 1001,
+     "title": "Sparchallenge 100 Umschläge | Cash Stuffing Vorlage",
+     "quantity": 1,
+     "price": {
+      "amount": 290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796652378
+    }
+   ]
+  },
+  {
+   "receipt_id": 900130,
+   "status": "Completed",
+   "created_timestamp": 1795192138,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795192138
+    }
+   ]
+  },
+  {
+   "receipt_id": 900131,
+   "status": "Completed",
+   "created_timestamp": 1794387499,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794387499
+    }
+   ]
+  },
+  {
+   "receipt_id": 900132,
+   "status": "Completed",
+   "created_timestamp": 1793347504,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793347504
+    }
+   ]
+  },
+  {
+   "receipt_id": 900133,
+   "status": "Completed",
+   "created_timestamp": 1790383633,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790383633
+    }
+   ]
+  },
+  {
+   "receipt_id": 900134,
+   "status": "Completed",
+   "created_timestamp": 1794683940,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794683940
+    }
+   ]
+  },
+  {
+   "receipt_id": 900135,
+   "status": "Completed",
+   "created_timestamp": 1790251671,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1790251671
+    }
+   ]
+  },
+  {
+   "receipt_id": 900136,
+   "status": "Completed",
+   "created_timestamp": 1794034816,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794034816
+    }
+   ]
+  },
+  {
+   "receipt_id": 900137,
+   "status": "Completed",
+   "created_timestamp": 1793784592,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793784592
+    }
+   ]
+  },
+  {
+   "receipt_id": 900138,
+   "status": "Completed",
+   "created_timestamp": 1793854006,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793854006
+    }
+   ]
+  },
+  {
+   "receipt_id": 900139,
+   "status": "Completed",
+   "created_timestamp": 1797162314,
+   "transactions": [
+    {
+     "listing_id": 1002,
+     "title": "Wochenplaner Minimalistisch | Digital Planner GoodNotes",
+     "quantity": 1,
+     "price": {
+      "amount": 650,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797162314
+    }
+   ]
+  },
+  {
+   "receipt_id": 900140,
+   "status": "Completed",
+   "created_timestamp": 1794530899,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794530899
+    }
+   ]
+  },
+  {
+   "receipt_id": 900141,
+   "status": "Completed",
+   "created_timestamp": 1796350790,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796350790
+    }
+   ]
+  },
+  {
+   "receipt_id": 900142,
+   "status": "Completed",
+   "created_timestamp": 1797200594,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797200594
+    }
+   ]
+  },
+  {
+   "receipt_id": 900143,
+   "status": "Completed",
+   "created_timestamp": 1791396247,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1791396247
+    }
+   ]
+  },
+  {
+   "receipt_id": 900144,
+   "status": "Completed",
+   "created_timestamp": 1796415575,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1796415575
+    }
+   ]
+  },
+  {
+   "receipt_id": 900145,
+   "status": "Completed",
+   "created_timestamp": 1794264256,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1794264256
+    }
+   ]
+  },
+  {
+   "receipt_id": 900146,
+   "status": "Completed",
+   "created_timestamp": 1792085501,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "Hochzeitsplaner Checkliste 2027 | Wedding Planner Deutsch",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1792085501
+    }
+   ]
+  },
+  {
+   "receipt_id": 900147,
+   "status": "Completed",
+   "created_timestamp": 1793576988,
+   "transactions": [
+    {
+     "listing_id": 1007,
+     "title": "Bewerbungsvorlage Modern | Lebenslauf Word Canva",
+     "quantity": 1,
+     "price": {
+      "amount": 990,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793576988
+    }
+   ]
+  },
+  {
+   "receipt_id": 900148,
+   "status": "Completed",
+   "created_timestamp": 1795395442,
+   "transactions": [
+    {
+     "listing_id": 1007,
+     "title": "Bewerbungsvorlage Modern | Lebenslauf Word Canva",
+     "quantity": 1,
+     "price": {
+      "amount": 990,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1795395442
+    }
+   ]
+  },
+  {
+   "receipt_id": 900149,
+   "status": "Completed",
+   "created_timestamp": 1793896880,
+   "transactions": [
+    {
+     "listing_id": 1007,
+     "title": "Bewerbungsvorlage Modern | Lebenslauf Word Canva",
+     "quantity": 1,
+     "price": {
+      "amount": 990,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793896880
+    }
+   ]
+  },
+  {
+   "receipt_id": 900150,
+   "status": "Completed",
+   "created_timestamp": 1793585750,
+   "transactions": [
+    {
+     "listing_id": 1007,
+     "title": "Bewerbungsvorlage Modern | Lebenslauf Word Canva",
+     "quantity": 1,
+     "price": {
+      "amount": 990,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793585750
+    }
+   ]
+  },
+  {
+   "receipt_id": 900151,
+   "status": "Completed",
+   "created_timestamp": 1793750400,
+   "transactions": [
+    {
+     "listing_id": 2001,
+     "title": "Adventskalender Rätsel 2025",
+     "quantity": 1,
+     "price": {
+      "amount": 390,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793750400
+    }
+   ]
+  },
+  {
+   "receipt_id": 900152,
+   "status": "Completed",
+   "created_timestamp": 1793664000,
+   "transactions": [
+    {
+     "listing_id": 2001,
+     "title": "Adventskalender Rätsel 2025",
+     "quantity": 1,
+     "price": {
+      "amount": 390,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793664000
+    }
+   ]
+  },
+  {
+   "receipt_id": 900153,
+   "status": "Completed",
+   "created_timestamp": 1793577600,
+   "transactions": [
+    {
+     "listing_id": 2001,
+     "title": "Adventskalender Rätsel 2025",
+     "quantity": 1,
+     "price": {
+      "amount": 390,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1793577600
+    }
+   ]
+  },
+  {
+   "receipt_id": 900154,
+   "status": "Canceled",
+   "created_timestamp": 1797033600,
+   "transactions": [
+    {
+     "listing_id": 1003,
+     "title": "x",
+     "quantity": 1,
+     "price": {
+      "amount": 1290,
+      "divisor": 100,
+      "currency_code": "EUR"
+     },
+     "paid_timestamp": 1797033600
+    }
+   ]
+  }
+ ]
+}
