@@ -11,6 +11,10 @@ from dotenv import load_dotenv
 
 VALID_MODES = ("draft", "active")
 
+# Hauptordner des Repos. Alle Etsy-Werkzeuge (Upload, Bundles, Wochenbericht) teilen sich
+# von hier aus dieselbe .env, dieselbe config.yaml und denselben Login in state/tokens.json.
+PROJEKT_ORDNER = Path(__file__).resolve().parents[2]
+
 
 @dataclass
 class Config:
@@ -30,8 +34,16 @@ class Config:
         return f"{self.api_keystring}:{self.api_shared_secret}"
 
 
+def _im_projekt(pfad: str | Path) -> Path:
+    """Relative Pfade gelten ab dem aktuellen Ordner, sonst ab dem Hauptordner des Repos."""
+    pfad = Path(pfad)
+    if pfad.is_absolute() or pfad.exists():
+        return pfad
+    return PROJEKT_ORDNER / pfad
+
+
 def load_config(config_path: str | Path = "config.yaml", env_path: str | Path = ".env") -> Config:
-    load_dotenv(env_path)
+    load_dotenv(_im_projekt(env_path))
     keystring = os.getenv("ETSY_KEYSTRING", "").strip()
     secret = os.getenv("ETSY_SHARED_SECRET", "").strip()
     if not keystring or not secret:
@@ -40,7 +52,7 @@ def load_config(config_path: str | Path = "config.yaml", env_path: str | Path = 
         )
 
     data: dict = {}
-    path = Path(config_path)
+    path = _im_projekt(config_path)
     if path.exists():
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
 
@@ -57,6 +69,12 @@ def load_config(config_path: str | Path = "config.yaml", env_path: str | Path = 
         mode=mode,
         daily_limit=int(data.get("daily_limit", 5)),
         products_dir=Path(data.get("products_dir", "products")),
-        state_dir=Path(data.get("state_dir", "state")),
+        state_dir=_state_ordner(Path(data.get("state_dir", "state"))),
         defaults=data.get("listing_defaults", {}) or {},
     )
+
+
+def _state_ordner(pfad: Path) -> Path:
+    # Immer derselbe Ordner, egal aus welchem Unterordner ein Werkzeug gestartet wird,
+    # damit es nur einen Login (state/tokens.json) für alle gibt.
+    return pfad if pfad.is_absolute() else PROJEKT_ORDNER / pfad

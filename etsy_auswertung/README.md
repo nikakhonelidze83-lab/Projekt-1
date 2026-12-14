@@ -23,13 +23,9 @@ Der Bericht landet in `etsy_auswertung/berichte/` als Markdown-Datei (zum Lesen)
 
 ## Einrichtung mit deinem Shop (einmalig, ca. 10 Minuten)
 
-1. **Etsy-App anlegen:** Auf <https://www.etsy.com/developers/your-apps> eine App erstellen (falls du noch keine hast). Dort findest du den **Keystring** und das **Shared Secret**. Trage als Callback-URL ein: `http://localhost:3003/callback`.
-2. **Zugangsdaten eintragen:** Kopiere `.env.beispiel` nach `.env` und trage Keystring und Shared Secret ein. Die `.env` wird nie hochgeladen. Hast du schon eine `.env` im Hauptordner für die Etsy-Automatisierung (`ETSY_KEYSTRING`, `ETSY_SHARED_SECRET`), wird diese automatisch mitbenutzt.
-3. **Anmelden:**
-   ```bash
-   python anmelden.py
-   ```
-   Der Browser öffnet sich, du bestätigst bei Etsy, fertig. Der Zugang gilt 90 Tage und verlängert sich bei jedem Bericht automatisch, solange Etsy einen neuen Token mitschickt. Läuft er doch einmal ab, sagt dir das Skript Bescheid und du startest `anmelden.py` erneut.
+1. **Gemeinsamen Etsy-Login einrichten:** Der Wochenbericht nutzt denselben Login wie alle anderen Etsy-Werkzeuge im Repo. Folge der Einrichtung im [Haupt-README](../README.md#einrichtung-einmalig-ca-15-minuten) (Etsy-App anlegen, `.env` im Hauptordner, `etsy-auto login`). Hast du das schon gemacht, ist hier nichts mehr zu tun.
+2. **In diesen Ordner wechseln:** `cd etsy_auswertung`
+3. Der Login verlängert sich bei jedem Bericht automatisch. Läuft er doch einmal ab (nach 90 Tagen ohne Nutzung), sagt dir das Skript Bescheid und du führst `etsy-auto login` erneut aus.
 4. **Bericht erstellen:**
    ```bash
    python wochenbericht.py
@@ -81,8 +77,7 @@ python -m unittest discover -s tests
 | Datei | Aufgabe |
 |---|---|
 | `wochenbericht.py` | Startpunkt: Daten holen, auswerten, Bericht speichern |
-| `etsy_lesen.py` | Nur-lesender Etsy-API-Client (Token-Erneuerung, Seiten abrufen) |
-| `anmelden.py` | Einmalige OAuth-Anmeldung (PKCE) mit Leserechten |
+| `etsy_lesen.py` | Nur-lesender Zugang über den gemeinsamen Etsy-Login (`src/etsy_auto`), nutzt nur GET |
 | `auswertung.py` | Berechnungen und Empfehlungsregeln, ohne Netzwerk |
 | `bericht.py` | Markdown- und CSV-Ausgabe |
 

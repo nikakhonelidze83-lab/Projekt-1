@@ -43,16 +43,15 @@ python -m etsy_bundles alles --csv ~/Downloads/EtsySoldOrderItems2026.csv
 
 ### Weg B: Direkt über die Etsy-API
 
-1. Kopiere `etsy_bundles/.env.beispiel` nach `etsy_bundles/.env` und trage deine Werte ein.
-   Die Werte kommen aus dem Etsy-Entwicklerportal und dem Login-Ablauf der Etsy-Basis im Repo.
-   Nötige Berechtigungen (Scopes): `transactions_r`, `listings_r`, für `--anlegen` zusätzlich `listings_w`.
+1. Einmal den gemeinsamen Etsy-Login einrichten, siehe [Haupt-README](../README.md#einrichtung-einmalig-ca-15-minuten)
+   (Etsy-App, `.env` im Hauptordner, `etsy-auto login`). Derselbe Login gilt für alle Etsy-Werkzeuge im Repo.
 2. Ausführen:
 
 ```bash
 python -m etsy_bundles alles
 ```
 
-Die `.env`-Datei steht in `.gitignore` und wird nie hochgeladen. Schreib Zugangsdaten nie in den Code.
+Die `.env` und der Token (`state/tokens.json`) stehen in `.gitignore` und werden nie hochgeladen.
 
 ## Optionen
 

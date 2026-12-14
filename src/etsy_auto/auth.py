@@ -18,7 +18,11 @@ from .config import Config
 
 AUTH_URL = "https://www.etsy.com/oauth/connect"
 TOKEN_URL = "https://api.etsy.com/v3/public/oauth/token"
-SCOPES = "listings_r listings_w shops_r"
+# Ein Login für alle Werkzeuge im Repo:
+#   listings_r/listings_w  Upload (etsy-auto) und Bundle-Entwürfe (etsy_bundles --anlegen)
+#   shops_r                Shop finden
+#   transactions_r         Verkäufe lesen (etsy_bundles, etsy_auswertung)
+SCOPES = "listings_r listings_w shops_r transactions_r"
 
 
 def make_pkce_pair() -> tuple[str, str]:
@@ -54,6 +58,9 @@ class TokenStore:
     def save(self, token: dict) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         token = dict(token)
+        if not token.get("refresh_token"):
+            # Schickt Etsy beim Erneuern keinen neuen Refresh-Token, den alten behalten.
+            token["refresh_token"] = (self.load() or {}).get("refresh_token")
         token["expires_at"] = int(time.time()) + int(token.get("expires_in", 3600)) - 60
         self.path.write_text(json.dumps(token, indent=2), encoding="utf-8")
 
@@ -129,10 +136,38 @@ def get_access_token(cfg: Config) -> str:
     if not token:
         raise SystemExit("Noch nicht eingeloggt. Führe zuerst `etsy-auto login` aus.")
     if token.get("expires_at", 0) <= time.time():
-        token = refresh(cfg, token["refresh_token"])
+        try:
+            token = refresh(cfg, token["refresh_token"])
+        except requests.HTTPError:
+            raise SystemExit(
+                "Der Etsy-Login ist abgelaufen (gilt 90 Tage). Bitte erneut `etsy-auto login` ausführen."
+            ) from None
     return token["access_token"]
 
 
 def user_id_from_token(access_token: str) -> int:
     # Etsy-Access-Tokens beginnen mit der numerischen User-ID, gefolgt von einem Punkt.
     return int(access_token.split(".", 1)[0])
+
+
+def verbinden(cfg: Config | None = None):
+    """Gemeinsamer Einstieg für alle Etsy-Werkzeuge im Repo.
+
+    Lädt .env und config.yaml aus dem Hauptordner, nutzt den Login aus `etsy-auto login`
+    (erneuert ihn bei Bedarf) und gibt (Config, EtsyClient) zurück.
+    """
+    from .config import load_config
+    from .etsy_api import EtsyClient
+
+    cfg = cfg or load_config()
+    return cfg, EtsyClient(cfg.api_key_header, get_access_token(cfg))
+
+
+def shop_id(cfg: Config, client) -> int:
+    """Shop-ID aus config.yaml/ETSY_SHOP_ID, sonst direkt bei Etsy nachfragen."""
+    if cfg.shop_id:
+        return int(cfg.shop_id)
+    ich = client.get_me()
+    if not ich.get("shop_id"):
+        raise SystemExit("Zu diesem Etsy-Konto wurde kein Shop gefunden.")
+    return int(ich["shop_id"])

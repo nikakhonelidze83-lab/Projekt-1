@@ -30,12 +30,43 @@ class EtsyClient:
             return resp.json() if resp.content else {}
         raise EtsyError(f"{method} {path}: zu viele Anfragen")
 
+    # --- Lesen ------------------------------------------------------------
+    def get(self, path: str, params: dict | None = None) -> dict:
+        return self._request("GET", path, params=params)
+
+    def alle_seiten(self, path: str, params: dict | None = None, max_eintraege: int = 5000) -> list[dict]:
+        """Holt eine Liste seitenweise (je 100) bis zum Ende oder bis max_eintraege."""
+        ergebnisse: list[dict] = []
+        offset = 0
+        while len(ergebnisse) < max_eintraege:
+            seite = self.get(path, {**(params or {}), "limit": 100, "offset": offset})
+            treffer = seite.get("results", [])
+            ergebnisse.extend(treffer)
+            if len(treffer) < 100:
+                break
+            offset += 100
+        return ergebnisse[:max_eintraege]
+
+    def get_me(self) -> dict:
+        return self.get("/users/me")
+
+    def get_listings(self, shop_id: int, state: str = "active") -> list[dict]:
+        return self.alle_seiten(f"/shops/{shop_id}/listings", {"state": state})
+
+    def get_transactions(self, shop_id: int, max_eintraege: int = 5000) -> list[dict]:
+        return self.alle_seiten(f"/shops/{shop_id}/transactions", max_eintraege=max_eintraege)
+
+    def get_receipts(self, shop_id: int, min_created: int | None = None) -> list[dict]:
+        params = {"min_created": min_created} if min_created else None
+        return self.alle_seiten(f"/shops/{shop_id}/receipts", params)
+
     def get_shops_for_user(self, user_id: int) -> dict:
         return self._request("GET", f"/users/{user_id}/shops")
 
     def get_seller_taxonomy(self) -> dict:
         return self._request("GET", "/seller-taxonomy/nodes")
 
+    # --- Schreiben ----------------------------------------------------------
     def create_draft_listing(self, shop_id: int, listing: dict) -> dict:
         data = dict(listing)
         for key in ("tags", "materials", "styles"):

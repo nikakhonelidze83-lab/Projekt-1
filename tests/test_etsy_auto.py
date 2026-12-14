@@ -141,3 +141,52 @@ def test_client_raises_on_error():
     session.request.return_value = MagicMock(status_code=400, text="bad", content=b"bad")
     with pytest.raises(EtsyError):
         EtsyClient("k:s", "t", session=session).activate_listing(1, 2)
+
+
+# --- Gemeinsamer Etsy-Login für alle Werkzeuge ------------------------------
+
+
+def test_ein_login_deckt_alle_werkzeuge_ab(tmp_path):
+    url = auth.build_auth_url(make_cfg(tmp_path), "st", "ch")
+    for scope in ("listings_r", "listings_w", "shops_r", "transactions_r"):
+        assert scope in url
+
+
+def test_token_ordner_liegt_immer_im_hauptordner(tmp_path, monkeypatch):
+    from etsy_auto.config import PROJEKT_ORDNER, load_config
+
+    monkeypatch.setenv("ETSY_KEYSTRING", "k")
+    monkeypatch.setenv("ETSY_SHARED_SECRET", "s")
+    monkeypatch.chdir(tmp_path)  # z. B. aus etsy_auswertung/ gestartet
+    assert load_config().state_dir == PROJEKT_ORDNER / "state"
+
+
+def test_erneuerter_token_behaelt_refresh_token(tmp_path):
+    store = auth.TokenStore(tmp_path / "tokens.json")
+    store.save({"access_token": "1.a", "refresh_token": "r1", "expires_in": 3600})
+    store.save({"access_token": "1.b", "expires_in": 3600})
+    assert store.load()["refresh_token"] == "r1"
+
+
+def test_alle_seiten_blaettert_bis_zum_ende():
+    session = MagicMock()
+    session.headers = {}
+    seiten = [{"results": [{"i": n} for n in range(100)]}, {"results": [{"i": 100}]}]
+    session.request.side_effect = [MagicMock(status_code=200, content=b"x", json=lambda s=s: s) for s in seiten]
+    ergebnis = EtsyClient("k:s", "t", session=session).get_transactions(7)
+    assert len(ergebnis) == 101
+    assert session.request.call_args_list[1].kwargs["params"]["offset"] == 100
+
+
+def test_bundles_nutzen_den_gemeinsamen_client():
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from etsy_bundles.api import EtsyClient as BundleClient
+
+    etsy = MagicMock()
+    client = BundleClient(etsy, 42)
+    client.aktive_listings()
+    client.entwurf_anlegen({"title": "x"})
+    etsy.get_listings.assert_called_once_with(42, "active")
+    etsy.create_draft_listing.assert_called_once_with(42, {"title": "x"})

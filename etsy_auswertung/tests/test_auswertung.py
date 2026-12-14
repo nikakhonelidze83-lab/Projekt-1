@@ -113,20 +113,34 @@ class AuswertungTest(unittest.TestCase):
 
 
 class NurLesenTest(unittest.TestCase):
-    def test_client_sendet_nur_get_an_die_shop_api(self):
-        """Sicherheitsnetz: Der Etsy-Client darf nur GET an die Shop-API schicken."""
+    def test_leser_nutzt_nur_lesende_aufrufe(self):
+        """Sicherheitsnetz: Der Wochenbericht darf vom Etsy-Client nur get/alle_seiten benutzen."""
         quelle = (ORDNER / "etsy_lesen.py").read_text(encoding="utf-8")
-        methoden = {
-            kw.value.value
+        aufrufe = {
+            knoten.func.attr
             for knoten in ast.walk(ast.parse(quelle))
             if isinstance(knoten, ast.Call)
-            for kw in knoten.keywords
-            if kw.arg == "method" and isinstance(kw.value, ast.Constant)
+            and isinstance(knoten.func, ast.Attribute)
+            and isinstance(knoten.func.value, ast.Attribute)
+            and knoten.func.value.attr == "_client"
         }
-        self.assertEqual(methoden, {"GET", "POST"})
-        # Das einzige POST ist der Token-Tausch beim Login-Server.
-        self.assertEqual(quelle.count('method="POST"'), 1)
-        self.assertIn('TOKEN_URL,\n            data=daten,\n            method="POST"', quelle)
+        self.assertEqual(aufrufe, {"get", "alle_seiten"})
+        for verboten in ("POST", "PUT", "PATCH", "DELETE", "_request", "create_", "upload_", "activate_"):
+            self.assertNotIn(verboten, quelle)
+
+    def test_shared_get_ist_wirklich_get(self):
+        from unittest.mock import MagicMock
+
+        sys.path.insert(0, str(ORDNER.parent / "src"))
+        from etsy_auto.etsy_api import EtsyClient
+
+        session = MagicMock()
+        session.headers = {}
+        session.request.return_value = MagicMock(status_code=200, content=b"{}", json=lambda: {"results": []})
+        EtsyClient("k:s", "t", session=session).alle_seiten("/shops/1/receipts", {"min_created": 5})
+        methode, url = session.request.call_args.args
+        self.assertEqual(methode, "GET")
+        self.assertTrue(url.endswith("/shops/1/receipts"))
 
 
 if __name__ == "__main__":

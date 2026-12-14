@@ -1,3 +1,19 @@
+# Etsy-Einkommen auf Autopilot
+
+Werkzeuge für einen Etsy-Shop mit digitalen Download-Produkten. Jedes hat einen eigenen Ordner und ein eigenes README:
+
+| Ordner | Was es macht |
+|---|---|
+| `src/etsy_auto/` (dieses README) | Produkte aus Vorlagen erzeugen und auf Etsy hochladen. Enthält auch den **gemeinsamen Etsy-Login** |
+| `etsy_bundles/` | Bundle-Vorschläge aus Bestsellern und saisonaler Rabatt-Kalender |
+| `etsy_auswertung/` | Wochenbericht mit Empfehlungen, nur lesend |
+| `newsletter-funnel/` | Gratis-Vorlage gegen E-Mail mit Brevo (Double-Opt-in, 5 Willkommensmails) |
+| `pinterest-autopilot/` | Pins aus Etsy-Produkten erzeugen und verteilt posten (GitHub Actions) |
+
+**Ein Login für alles:** Alle Etsy-Werkzeuge nutzen dieselbe `.env` im Hauptordner und denselben Login
+(`etsy-auto login`, gespeichert in `state/tokens.json`, erneuert sich automatisch). Du richtest Etsy also nur
+einmal ein, wie unten beschrieben.
+
 # Etsy-Automatisierung
 
 Dieses Tool erzeugt digitale Produkte aus Vorlagen und lädt sie automatisch in deinen Etsy-Shop hoch:
@@ -68,4 +84,5 @@ images: [bild1.jpg, bild2.jpg]
 - Etsy verlangt, dass du KI-erstellte Inhalte kennzeichnest. Qualität geht vor Menge: viele schwache
   Inserate schaden dem Ranking deines ganzen Shops.
 - Die Beispielvorlage ist bewusst schlicht. Echte Verkäufe kommen mit eigenen, schönen Designs.
-- Tests laufen mit `pip install -e .[dev]` und `pytest`.
+- Tests laufen mit `pip install -e .[dev]` und `pytest tests etsy_bundles/tests etsy_auswertung/tests`
+  (Pinterest: `cd pinterest-autopilot && pytest tests`).

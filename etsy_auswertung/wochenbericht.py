@@ -45,9 +45,8 @@ def main(argv: list[str] | None = None) -> int:
         heute = date.fromisoformat(args.datum or roh["stichtag"])
         suchbegriffe = lade_suchbegriffe(ORDNER / "beispieldaten" / "suchbegriffe.csv")
     else:
-        from etsy_lesen import EtsyFehler, EtsyLeser, lade_env
+        from etsy_lesen import EtsyFehler, EtsyLeser
 
-        lade_env()
         heute = date.fromisoformat(args.datum) if args.datum else datetime.now(timezone.utc).date()
         try:
             roh = EtsyLeser().lade_daten(tage=90)
