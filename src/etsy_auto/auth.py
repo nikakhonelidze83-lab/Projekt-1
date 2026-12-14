@@ -5,6 +5,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import os
 import secrets
 import time
 import webbrowser
@@ -133,6 +134,10 @@ def refresh(cfg: Config, refresh_token: str) -> dict:
 def get_access_token(cfg: Config) -> str:
     store = TokenStore(cfg.state_dir / "tokens.json")
     token = store.load()
+    if not token and os.getenv("ETSY_REFRESH_TOKEN", "").strip():
+        # Ohne Browser (z. B. GitHub Actions): Refresh-Token aus der Umgebung nehmen.
+        # Der erneuerte Token landet danach in state/tokens.json.
+        token = {"refresh_token": os.environ["ETSY_REFRESH_TOKEN"].strip(), "expires_at": 0}
     if not token:
         raise SystemExit("Noch nicht eingeloggt. Führe zuerst `etsy-auto login` aus.")
     if token.get("expires_at", 0) <= time.time():

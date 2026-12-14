@@ -190,3 +190,19 @@ def test_bundles_nutzen_den_gemeinsamen_client():
     client.entwurf_anlegen({"title": "x"})
     etsy.get_listings.assert_called_once_with(42, "active")
     etsy.create_draft_listing.assert_called_once_with(42, {"title": "x"})
+
+
+def test_refresh_token_aus_umgebung_fuer_github_actions(tmp_path, monkeypatch):
+    cfg = make_cfg(tmp_path)
+    monkeypatch.setenv("ETSY_REFRESH_TOKEN", "r-env")
+    gesehen = {}
+
+    def fake_refresh(c, rt):
+        gesehen["rt"] = rt
+        auth.TokenStore(c.state_dir / "tokens.json").save({"access_token": "7.neu", "refresh_token": "r2", "expires_in": 3600})
+        return auth.TokenStore(c.state_dir / "tokens.json").load()
+
+    monkeypatch.setattr(auth, "refresh", fake_refresh)
+    assert auth.get_access_token(cfg) == "7.neu"
+    assert gesehen["rt"] == "r-env"
+    assert auth.TokenStore(cfg.state_dir / "tokens.json").load()["refresh_token"] == "r2"
