@@ -1,0 +1,21 @@
+# Deine Shop-ID (findest du mit: etsy-auto shop)
+shop_id:
+
+# draft  = Inserate landen als Entwurf, du schaltest sie selbst live
+# active = Inserate gehen sofort live (kostet 0,20 $ pro Inserat)
+mode: draft
+
+# Höchstens so viele neue Inserate pro Tag
+daily_limit: 5
+
+products_dir: products
+state_dir: state
+
+# Werte, die für jedes Inserat gelten, falls product.yaml sie nicht selbst setzt
+listing_defaults:
+  quantity: 999
+  who_made: i_did
+  when_made: made_to_order
+  is_supply: false
+  type: download
+  # taxonomy_id: 0   # Etsy-Kategorie, finden mit: etsy-auto kategorien planner

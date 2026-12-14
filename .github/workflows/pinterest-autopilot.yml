@@ -1,0 +1,91 @@
+name: Pinterest-Autopilot
+
+# Postet fällige Pins aus pinterest-autopilot/daten/zeitplan.json.
+# Läuft nur, wenn die Repository-Variable PINTEREST_AUTOPILOT_AKTIV auf "true" steht.
+# Anleitung: pinterest-autopilot/README.md
+
+on:
+  schedule:
+    # alle 2 Stunden zwischen 7 und 21 Uhr UTC (Pins werden nur gepostet, wenn sie fällig sind)
+    - cron: "17 7-21/2 * * *"
+  workflow_dispatch:
+    inputs:
+      trockenlauf:
+        description: "Nur anzeigen, nichts posten"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinterest-autopilot
+  cancel-in-progress: false
+
+jobs:
+  posten:
+    if: vars.PINTEREST_AUTOPILOT_AKTIV == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: pinterest-autopilot
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Fällige Pins posten
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          PINTEREST_API_BASE: ${{ vars.PINTEREST_API_BASE || 'https://api.pinterest.com/v5' }}
+          PINTEREST_NEUER_REFRESH_TOKEN_DATEI: ${{ runner.temp }}/neuer_refresh_token
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.trockenlauf }}" = "true" ]; then
+            python -m autopilot posten --trockenlauf
+          else
+            python -m autopilot posten
+          fi
+
+      - name: Neuen Refresh-Token als Secret speichern (optional)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          DATEI: ${{ runner.temp }}/neuer_refresh_token
+        run: |
+          if [ -s "$DATEI" ]; then
+            if [ -n "$GH_TOKEN" ]; then
+              gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$DATEI"
+              echo "Refresh-Token aktualisiert."
+            else
+              echo "::warning::Pinterest hat einen neuen Refresh-Token ausgegeben. Ohne GH_SECRETS_TOKEN kann er nicht gespeichert werden. Bitte alle 50 Tage neu anmelden (siehe README)."
+            fi
+            rm -f "$DATEI"
+          fi
+
+      - name: Zeitplan zurückschreiben
+        if: always()
+        run: |
+          git config user.name "pinterest-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f daten/zeitplan.json ] || { echo "Noch kein Zeitplan."; exit 0; }
+          git add daten/zeitplan.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "Pinterest-Autopilot: Zeitplan aktualisiert"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

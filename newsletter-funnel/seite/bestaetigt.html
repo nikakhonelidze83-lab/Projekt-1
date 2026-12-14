@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Danke für deine Bestätigung</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <div class="huelle">
+    <div class="kopf" data-feld="markenname"></div>
+
+    <main class="mitte">
+      <h1>Geschafft! Hier ist deine Vorlage 🎉</h1>
+      <p class="untertitel">
+        Danke, dass du deine E-Mail-Adresse bestätigt hast. Du kannst die Vorlage
+        jetzt herunterladen. Den Link bekommst du außerdem gleich noch per E-Mail.
+      </p>
+      <p><a class="knopf" id="download" href="#">Vorlage herunterladen</a></p>
+
+      <p class="kleingedruckt" style="margin-top:40px">
+        Lust auf mehr? In meinem Shop findest du noch mehr Vorlagen.
+      </p>
+      <p><a id="shop" href="#">Zum Shop →</a></p>
+    </main>
+
+    <footer class="fuss">
+      <a id="impressum-link" href="#">Impressum</a>
+      <a id="datenschutz-link" href="#">Datenschutz</a>
+    </footer>
+  </div>
+
+  <script src="seite.js"></script>
+  <script>
+    (function () {
+      var c = window.FUNNEL_CONFIG;
+      var dl = document.getElementById("download");
+      if (c.freebieDownloadLink) {
+        dl.href = c.freebieDownloadLink;
+      } else {
+        dl.textContent = "Download-Link fehlt noch (config.js)";
+        dl.removeAttribute("href");
+      }
+      document.getElementById("shop").href = c.shopLink;
+    })();
+  </script>
+</body>
+</html>
