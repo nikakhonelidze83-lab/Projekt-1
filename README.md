@@ -46,6 +46,9 @@ Sicherheitsnetze: ein **Tageslimit** (`daily_limit`), jedes Produkt wird nur **e
 3. **`.env` anlegen:** `.env.example` nach `.env` kopieren und Keystring und Shared Secret eintragen.
    Die `.env` wird nie hochgeladen (steht in `.gitignore`).
 4. **Einloggen:** `etsy-auto login` → Browser öffnet sich → Zugriff erlauben.
+   Ohne Browser auf demselben Rechner (z. B. in der Cloud): `etsy-auto login --link`, den Link öffnen,
+   erlauben, dann die Adresse der Fehlerseite (`http://localhost:3003/callback?code=…`) kopieren und
+   `etsy-auto login --adresse "<Adresse>"` ausführen.
 5. **Shop-ID eintragen:** `etsy-auto shop` ausführen und die angezeigte ID in `config.yaml` bei `shop_id` eintragen.
 6. **Kategorie wählen:** `etsy-auto kategorien planner` und die passende Nummer als `taxonomy_id`
    in `config.yaml` (gilt für alle) oder in der Vorlage eintragen.
