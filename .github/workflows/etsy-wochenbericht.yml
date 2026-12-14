@@ -84,7 +84,7 @@ jobs:
         run: |
           python3 - > "$RUNNER_TEMP/etsy_rt" <<'PY'
           import json, os
-          for datei in ("state/tokens.json", "etsy_auswertung/.etsy_token.json"):
+          for datei in ("state/tokens.json",):
               try:
                   rt = json.load(open(datei)).get("refresh_token") or ""
               except (OSError, ValueError):
@@ -93,7 +93,7 @@ jobs:
                   print(rt, end="")
                   break
           PY
-          rm -f state/tokens.json etsy_auswertung/.etsy_token.json
+          rm -f state/tokens.json
           [ -s "$RUNNER_TEMP/etsy_rt" ] || { echo "Etsy-Zugang unverändert."; exit 0; }
           echo "::add-mask::$(cat "$RUNNER_TEMP/etsy_rt")"
           if [ -n "$GH_TOKEN" ]; then
