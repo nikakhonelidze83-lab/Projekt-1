@@ -1,0 +1,17 @@
+{
+  "_hinweis": "Öffentliche Angaben für die Mails. KEINE Passwörter oder API-Schlüssel hier eintragen.",
+  "ABSENDER_NAME": "Nika von DEIN SHOPNAME",
+  "MARKENNAME": "DEIN SHOPNAME",
+  "SHOP_LINK": "https://www.etsy.com/shop/DEINSHOP",
+  "FREEBIE_LINK": "https://LINK-ZUR-GRATIS-VORLAGE",
+  "BESTSELLER_1_NAME": "Name deines Bestsellers 1",
+  "BESTSELLER_1_LINK": "https://www.etsy.com/listing/...",
+  "BESTSELLER_2_NAME": "Name deines Bestsellers 2",
+  "BESTSELLER_2_LINK": "https://www.etsy.com/listing/...",
+  "BESTSELLER_3_NAME": "Name deines Bestsellers 3",
+  "BESTSELLER_3_LINK": "https://www.etsy.com/listing/...",
+  "RABATTCODE": "NEWSLETTER15",
+  "RABATT_PROZENT": "15",
+  "IMPRESSUM_ZEILE": "Vorname Nachname · Straße 1 · 12345 Ort · deine@email.de",
+  "IMPRESSUM_LINK": "https://DEINE-SEITE/impressum.html"
+}
