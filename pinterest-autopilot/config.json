@@ -1,0 +1,14 @@
+{
+  "_hinweis": "Keine Passwörter oder Tokens hier eintragen! Die gehören in .env bzw. GitHub-Secrets.",
+  "sprache": "de",
+  "board_id": "",
+  "startdatum": null,
+  "pins_pro_tag": 3,
+  "uhrzeiten": ["10:00", "15:00", "20:00"],
+  "zeitzone": "Europe/Berlin",
+  "varianten_pro_produkt": 4,
+  "tage_zwischen_pins_desselben_produkts": 7,
+  "max_pins_pro_lauf": 3,
+  "utm_parameter": true,
+  "zufalls_minuten": 20
+}
