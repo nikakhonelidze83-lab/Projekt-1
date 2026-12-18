@@ -1,0 +1,44 @@
+name: Kraken-Spielgeld-Bot
+
+# Paper Trading mit Spielgeld, nutzt nur öffentliche Kraken-Kurse. Kein Login, kein echtes Geld.
+on:
+  schedule:
+    - cron: "43 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kraken-bot
+  cancel-in-progress: false
+
+jobs:
+  lauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bot laufen lassen
+        working-directory: kraken-bot
+        run: |
+          python bot.py state.json state.json | tee ausgabe.txt
+          [ -f bericht.md ] || printf '# Kraken-Bot Tagesbericht\n\n' > bericht.md
+          echo "## $(date -u '+%Y-%m-%d')" >> bericht.md
+          sed 's/^/- /' ausgabe.txt >> bericht.md
+          echo >> bericht.md
+          rm ausgabe.txt
+
+      - name: Stand speichern
+        run: |
+          git config user.name "kraken-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kraken-bot/state.json kraken-bot/bericht.md
+          git diff --cached --quiet || git commit -m "Kraken-Bot: Stand $(date -u '+%Y-%m-%d')"
+          git pull --rebase
+          git push
