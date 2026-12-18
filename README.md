@@ -9,6 +9,8 @@ Werkzeuge für einen Etsy-Shop mit digitalen Download-Produkten. Jedes hat einen
 | `etsy_auswertung/` | Wochenbericht mit Empfehlungen, nur lesend |
 | `newsletter-funnel/` | Gratis-Vorlage gegen E-Mail mit Brevo (Double-Opt-in, 5 Willkommensmails) |
 | `pinterest-autopilot/` | Pins aus Etsy-Produkten erzeugen und verteilt posten (GitHub Actions) |
+| `insta-autopilot/` | Reels, Bilder, Karussells und Storys für Pfotenliebe und Obst Geschichten zur geplanten Zeit posten (offizielle Instagram-API, GitHub Actions) |
+| `insta-werkzeuge/` | Anleitungen: MoneyPrinterTurbo, n8n (Kooperations-Mails), Postiz, ComfyUI + Wan 2.2 |
 
 **Ein Login für alles:** Alle Etsy-Werkzeuge nutzen dieselbe `.env` im Hauptordner und denselben Login
 (`etsy-auto login`, gespeichert in `state/tokens.json`, erneuert sich automatisch). Du richtest Etsy also nur

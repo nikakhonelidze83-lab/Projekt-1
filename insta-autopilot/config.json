@@ -1,0 +1,24 @@
+{
+  "_hinweis": "Keine Passwörter oder Tokens hier eintragen! Die gehören in .env bzw. GitHub-Secrets.",
+  "zeitzone": "Europe/Berlin",
+  "api_version": "v27.0",
+  "medien_basis_url": "https://nikakhonelidze83-lab.github.io/Projekt-1/insta-autopilot/medien",
+  "max_beitraege_pro_lauf": 2,
+  "max_verspaetung_stunden": 12,
+  "konten": {
+    "pfotenliebe": {
+      "_hinweis": "Erst auf true stellen, wenn vidIQ für dieses Konto nichts mehr einplant, sonst gibt es Doppelposts.",
+      "aktiv": false,
+      "beitraege_pro_tag": 2,
+      "min_stunden_abstand": 4,
+      "ki_generiert": false
+    },
+    "obst": {
+      "_hinweis": "Erst auf true stellen, wenn Metricool für dieses Konto nichts mehr einplant. ki_generiert setzt das KI-Label von Instagram.",
+      "aktiv": false,
+      "beitraege_pro_tag": 2,
+      "min_stunden_abstand": 4,
+      "ki_generiert": true
+    }
+  }
+}
