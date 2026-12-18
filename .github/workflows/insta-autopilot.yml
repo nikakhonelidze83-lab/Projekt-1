@@ -1,0 +1,70 @@
+name: Insta-Autopilot
+
+# Postet fällige Beiträge aus insta-autopilot/beitraege.csv über die offizielle Instagram-API.
+# Läuft nur, wenn die Repository-Variable INSTA_AUTOPILOT_AKTIV auf "true" steht.
+# Zusätzlich muss jedes Konto in insta-autopilot/config.json auf "aktiv": true stehen.
+# Anleitung: insta-autopilot/README.md
+
+on:
+  schedule:
+    # stündlich zwischen 6 und 22 Uhr UTC (es wird nur gepostet, was fällig ist)
+    - cron: "7 6-22 * * *"
+  workflow_dispatch:
+    inputs:
+      trockenlauf:
+        description: "Nur anzeigen, nichts posten"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insta-autopilot
+  cancel-in-progress: false
+
+jobs:
+  posten:
+    if: vars.INSTA_AUTOPILOT_AKTIV == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: insta-autopilot
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fällige Beiträge posten
+        env:
+          IG_PFOTENLIEBE_TOKEN: ${{ secrets.IG_PFOTENLIEBE_TOKEN }}
+          IG_PFOTENLIEBE_USER_ID: ${{ secrets.IG_PFOTENLIEBE_USER_ID }}
+          IG_OBST_TOKEN: ${{ secrets.IG_OBST_TOKEN }}
+          IG_OBST_USER_ID: ${{ secrets.IG_OBST_USER_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.trockenlauf }}" = "true" ]; then
+            python -m instapilot posten --trockenlauf
+          else
+            python -m instapilot posten
+          fi
+
+      - name: Status zurückschreiben
+        if: always()
+        run: |
+          git config user.name "insta-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f daten/status.json ] || { echo "Noch kein Status."; exit 0; }
+          git add daten/status.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "Insta-Autopilot: Status aktualisiert"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

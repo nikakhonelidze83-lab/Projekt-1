@@ -1,0 +1,56 @@
+name: Insta-Tokens verlängern
+
+# Instagram-Langzeit-Tokens laufen nach 60 Tagen ab. Dieser Lauf verlängert sie
+# am 1. und 15. jedes Monats und speichert sie als neue Secrets.
+# Braucht das Secret GH_SECRETS_TOKEN (siehe insta-autopilot/README.md, Schritt 6).
+
+on:
+  schedule:
+    - cron: "23 5 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verlaengern:
+    if: vars.INSTA_AUTOPILOT_AKTIV == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: insta-autopilot
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tokens verlängern
+        env:
+          IG_PFOTENLIEBE_TOKEN: ${{ secrets.IG_PFOTENLIEBE_TOKEN }}
+          IG_OBST_TOKEN: ${{ secrets.IG_OBST_TOKEN }}
+          INSTA_NEUE_TOKENS_ORDNER: ${{ runner.temp }}/tokens
+        run: |
+          mkdir -p "$INSTA_NEUE_TOKENS_ORDNER"
+          python -m instapilot token-erneuern
+
+      - name: Neue Tokens als Secrets speichern
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          ORDNER: ${{ runner.temp }}/tokens
+        run: |
+          shopt -s nullglob
+          dateien=("$ORDNER"/*)
+          [ ${#dateien[@]} -gt 0 ] || { echo "Keine neuen Tokens."; exit 0; }
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::GH_SECRETS_TOKEN fehlt. Neue Tokens können nicht gespeichert werden. Bitte alle 50 Tage neu erzeugen (siehe README)."
+            exit 0
+          fi
+          for datei in "${dateien[@]}"; do
+            gh secret set "$(basename "$datei")" --repo "$GITHUB_REPOSITORY" < "$datei"
+            echo "$(basename "$datei") aktualisiert."
+          done
+          rm -rf "$ORDNER"
