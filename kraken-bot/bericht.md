@@ -1,0 +1,7 @@
+# Kraken-Bot Tagesbericht
+
+## 2026-12-19
+- BTC: Kurs 44,212 € | 100-Tage-Schnitt 63,887 € | Trend ↓ | Aktion: warten | Wert 500.00 €
+- ETH: Kurs 1,463 € | 100-Tage-Schnitt 1,922 € | Trend ↓ | Aktion: warten | Wert 500.00 €
+- GESAMT Bot: 1,000.00 € (+0.0 %) | Vergleich Kaufen&Halten: 1,000.00 € (+0.0 %) | Start 2026-12-19 mit 1000 € Spielgeld | Trades bisher: 0
+
