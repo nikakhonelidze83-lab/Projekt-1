@@ -94,14 +94,7 @@ def _wait_for_code(redirect_uri: str, expected_state: str) -> str:
     return result["code"]
 
 
-def login(cfg: Config) -> dict:
-    verifier, challenge = make_pkce_pair()
-    state = secrets.token_urlsafe(16)
-    url = build_auth_url(cfg, state, challenge)
-    print("Öffne diesen Link im Browser und erlaube den Zugriff:\n", url)
-    webbrowser.open(url)
-    code = _wait_for_code(cfg.redirect_uri, state)
-
+def _exchange_code(cfg: Config, code: str, verifier: str) -> dict:
     resp = requests.post(
         TOKEN_URL,
         data={
@@ -116,6 +109,49 @@ def login(cfg: Config) -> dict:
     resp.raise_for_status()
     token = resp.json()
     TokenStore(cfg.state_dir / "tokens.json").save(token)
+    return token
+
+
+def login(cfg: Config) -> dict:
+    verifier, challenge = make_pkce_pair()
+    state = secrets.token_urlsafe(16)
+    url = build_auth_url(cfg, state, challenge)
+    print("Öffne diesen Link im Browser und erlaube den Zugriff:\n", url)
+    webbrowser.open(url)
+    code = _wait_for_code(cfg.redirect_uri, state)
+    return _exchange_code(cfg, code, verifier)
+
+
+def start_link_login(cfg: Config) -> str:
+    """Login ohne lokalen Server, Schritt 1: Link erzeugen.
+
+    Für Rechner, auf denen kein Browser läuft (z. B. in der Cloud). Nach dem Erlauben
+    zeigt der Browser eine Fehlerseite unter localhost. Die Adresse dieser Seite wird
+    mit `finish_link_login` eingelöst.
+    """
+    verifier, challenge = make_pkce_pair()
+    state = secrets.token_urlsafe(16)
+    pending = cfg.state_dir / "pending_login.json"
+    pending.parent.mkdir(parents=True, exist_ok=True)
+    pending.write_text(json.dumps({"verifier": verifier, "state": state}), encoding="utf-8")
+    return build_auth_url(cfg, state, challenge)
+
+
+def finish_link_login(cfg: Config, redirected_url: str) -> dict:
+    """Login ohne lokalen Server, Schritt 2: die Adresse aus dem Browser einlösen."""
+    pending = cfg.state_dir / "pending_login.json"
+    if not pending.exists():
+        raise SystemExit("Kein offener Login. Starte zuerst `etsy-auto login --link`.")
+    saved = json.loads(pending.read_text(encoding="utf-8"))
+    query = {k: v[0] for k, v in parse_qs(urlparse(redirected_url.strip()).query).items()}
+    if "error" in query:
+        raise SystemExit(f"Etsy hat den Login abgelehnt: {query.get('error_description', query['error'])}")
+    if "code" not in query:
+        raise SystemExit("In der Adresse fehlt `code=`. Bitte die ganze Adresse aus dem Browser kopieren.")
+    if query.get("state") != saved["state"]:
+        raise SystemExit("Sicherheitsprüfung fehlgeschlagen (state stimmt nicht). Bitte erneut einloggen.")
+    token = _exchange_code(cfg, query["code"], saved["verifier"])
+    pending.unlink()
     return token
 
 

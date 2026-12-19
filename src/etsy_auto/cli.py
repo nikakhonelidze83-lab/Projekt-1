@@ -16,7 +16,9 @@ from .publisher import PublishLog, publish_all
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="etsy-auto", description="Digitale Produkte automatisch auf Etsy hochladen.")
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("login", help="Einmalig bei Etsy einloggen")
+    log = sub.add_parser("login", help="Einmalig bei Etsy einloggen")
+    log.add_argument("--link", action="store_true", help="Nur den Login-Link ausgeben (ohne lokalen Browser)")
+    log.add_argument("--adresse", help="Adresse aus dem Browser nach dem Erlauben, schließt --link ab")
     sub.add_parser("shop", help="Deine Shop-ID anzeigen")
     gen = sub.add_parser("generate", help="Varianten aus den Vorlagen erzeugen")
     gen.add_argument("--vorlagen", default="vorlagen", help="Ordner mit Vorlagen (Standard: vorlagen)")
@@ -39,7 +41,14 @@ def main(argv: list[str] | None = None) -> None:
     cfg = load_config()
 
     if args.command == "login":
-        auth.login(cfg)
+        if args.link:
+            print("Öffne diesen Link, erlaube den Zugriff und kopiere danach die Adresse aus der Adresszeile:")
+            print(auth.start_link_login(cfg))
+            return
+        if args.adresse:
+            auth.finish_link_login(cfg, args.adresse)
+        else:
+            auth.login(cfg)
         print("Eingeloggt. Die Zugangsdaten liegen in state/tokens.json.")
     elif args.command == "shop":
         token = auth.get_access_token(cfg)

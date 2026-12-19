@@ -206,3 +206,34 @@ def test_refresh_token_aus_umgebung_fuer_github_actions(tmp_path, monkeypatch):
     assert auth.get_access_token(cfg) == "7.neu"
     assert gesehen["rt"] == "r-env"
     assert auth.TokenStore(cfg.state_dir / "tokens.json").load()["refresh_token"] == "r2"
+
+
+def test_login_per_link_loest_adresse_ein(tmp_path, monkeypatch):
+    cfg = Config(api_keystring="key", api_shared_secret="sec", state_dir=tmp_path)
+    url = auth.start_link_login(cfg)
+    assert "code_challenge=" in url
+    import json
+    saved = json.loads((tmp_path / "pending_login.json").read_text())
+
+    calls = {}
+
+    def fake_post(url, data, timeout):
+        calls.update(data)
+        resp = MagicMock()
+        resp.json.return_value = {"access_token": "123.abc", "refresh_token": "r", "expires_in": 3600}
+        return resp
+
+    monkeypatch.setattr(auth.requests, "post", fake_post)
+    redirected = f"http://localhost:3003/callback?code=XYZ&state={saved['state']}"
+    token = auth.finish_link_login(cfg, redirected)
+    assert token["access_token"] == "123.abc"
+    assert calls["code"] == "XYZ" and calls["code_verifier"] == saved["verifier"]
+    assert not (tmp_path / "pending_login.json").exists()
+    assert (tmp_path / "tokens.json").exists()
+
+
+def test_login_per_link_prueft_state(tmp_path):
+    cfg = Config(api_keystring="key", api_shared_secret="sec", state_dir=tmp_path)
+    auth.start_link_login(cfg)
+    with pytest.raises(SystemExit):
+        auth.finish_link_login(cfg, "http://localhost:3003/callback?code=XYZ&state=falsch")
