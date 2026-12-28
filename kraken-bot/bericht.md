@@ -45,3 +45,8 @@
 - ETH: Kurs 1,484 € | 100-Tage-Schnitt 1,867 € | Trend ↓ | Aktion: warten | Wert 500.00 €
 - GESAMT Bot: 1,000.00 € (+0.0 %) | Vergleich Kaufen&Halten: 1,031.38 € (+3.1 %) | Start 2026-12-19 mit 1000 € Spielgeld | Trades bisher: 0
 
+## 2026-12-28
+- BTC: Kurs 45,539 € | 100-Tage-Schnitt 61,899 € | Trend ↓ | Aktion: warten | Wert 500.00 €
+- ETH: Kurs 1,448 € | 100-Tage-Schnitt 1,859 € | Trend ↓ | Aktion: warten | Wert 500.00 €
+- GESAMT Bot: 1,000.00 € (+0.0 %) | Vergleich Kaufen&Halten: 1,009.79 € (+1.0 %) | Start 2026-12-19 mit 1000 € Spielgeld | Trades bisher: 0
+
